@@ -1,0 +1,35 @@
+[
+ {
+  "id": "terz",
+  "name": "Terz",
+  "description": "Terz: discover with Spotify, play with YouTube Music. An open-source Android music app with background playback, playlists, offline downloads, live lyrics and beautiful themes.",
+  "icon": "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/icon.png",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/MeerTech0/Terz",
+  "githubRepo": "MeerTech0/Terz",
+  "gitlabRepo": "",
+  "codebergRepo": "",
+  "gitlabDomain": "",
+  "releaseKeyword": "Terz-v",
+  "packageName": "com.terz.music",
+  "category": "Media",
+  "tags": [
+   "music",
+   "open source"
+  ],
+  "platform": "Android",
+  "size": "Varies",
+  "author": "Terz Team",
+  "screenshots": [
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_1.png",
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_2.png",
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_3.png",
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_4.png",
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_5.png",
+   "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_6.png"
+  ],
+  "officialSite": "https://github.com/MeerTech0/Terz"
+ }
+]
