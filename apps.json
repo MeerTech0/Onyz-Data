@@ -4,9 +4,9 @@
   "name": "Terz",
   "description": "Terz: discover with Spotify, play with YouTube Music. An open-source Android music app with background playback, playlists, offline downloads, live lyrics and beautiful themes.",
   "icon": "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/icon.png",
-  "version": "Latest",
-  "latestVersion": "Latest",
-  "downloadUrl": "#",
+  "version": "0.9.5",
+  "latestVersion": "0.9.5",
+  "downloadUrl": "https://github.com/MeerTech0/Terz/releases/download/v0.9.5/Terz-v0.9.5.apk",
   "repoUrl": "https://github.com/MeerTech0/Terz",
   "githubRepo": "MeerTech0/Terz",
   "gitlabRepo": "",
@@ -20,7 +20,7 @@
    "open source"
   ],
   "platform": "Android",
-  "size": "Varies",
+  "size": "27 MB",
   "author": "Terz Team",
   "screenshots": [
    "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_1.png",
