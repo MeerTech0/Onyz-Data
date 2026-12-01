@@ -31,5 +31,28 @@
    "https://raw.githubusercontent.com/MeerTech0/Terz/main/fastlane/metadata/android/en-US/images/screenshots/screenshot_6.png"
   ],
   "officialSite": "https://github.com/MeerTech0/Terz"
+ },
+ {
+  "id": "clip-premium",
+  "name": "CLIP Premium",
+  "description": "Movies, series and anime in one place — 4K HDR, multi-audio, zero noise.",
+  "icon": "https://raw.githubusercontent.com/MeerTech0/Clipmo/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+  "version": "1.0.0",
+  "latestVersion": "1.0.0",
+  "downloadUrl": "https://github.com/MeerTech0/Clipmo/releases/download/v1.0.0/Clipmo.apk",
+  "repoUrl": "https://github.com/MeerTech0/Clipmo",
+  "githubRepo": "MeerTech0/Clipmo",
+  "gitlabRepo": "",
+  "codebergRepo": "",
+  "gitlabDomain": "",
+  "releaseKeyword": "Clipmo",
+  "packageName": "com.clipmo.premium",
+  "category": "Media",
+  "platform": "Android",
+  "size": "1 MB",
+  "author": "Sameer",
+  "screenshots": [
+   "https://raw.githubusercontent.com/MeerTech0/Clipmo/HEAD/fastlane/metadata/android/en-US/images/screenshots/og-image.png"
+  ]
  }
 ]
