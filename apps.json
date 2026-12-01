@@ -75,5 +75,26 @@
   "size": "9 MB",
   "author": "Sameer",
   "screenshots": []
+ },
+ {
+  "id": "digital-khata",
+  "name": "Digital Khata",
+  "description": "Udhaar & jama ka asaan kirana ledger — har customer ka balance ek tap mein.",
+  "icon": "https://raw.githubusercontent.com/MeerTech0/Digital-Khata/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+  "version": "1.0.0",
+  "latestVersion": "1.0.0",
+  "downloadUrl": "https://github.com/MeerTech0/Digital-Khata/releases/download/v1.0.0/DigitalKhata.apk",
+  "repoUrl": "https://github.com/MeerTech0/Digital-Khata",
+  "githubRepo": "MeerTech0/Digital-Khata",
+  "gitlabRepo": "",
+  "codebergRepo": "",
+  "gitlabDomain": "",
+  "releaseKeyword": "DigitalKhata",
+  "packageName": "com.digital.khata",
+  "category": "Finance",
+  "platform": "Android",
+  "size": "9 MB",
+  "author": "Sameer",
+  "screenshots": []
  }
 ]
