@@ -107,18 +107,29 @@ def detect(repo, args):
     meta["releaseKeyword"] = kw
     meta["matched"] = [a for a in apks if re.search(kw, a, re.I)]
     meta["versions"] = [r["tag_name"] for r in rel[:3]]
+    # resolved facts for a fully-installable listing (version / size / direct download)
+    best = next((a for r in rel if not r.get("prerelease")
+                 for a in r.get("assets", []) if a["name"] in meta["matched"]), None)
+    if best:
+        owner_rel = next(r for r in rel if best in r.get("assets", []))
+        meta["latest"] = {"ver": owner_rel["tag_name"].lstrip("v"),
+                          "url": best["browser_download_url"],
+                          "size": f"{round(best['size'] / 1048576)} MB"}
+    else:
+        meta["latest"] = None
     return meta
 
 
 def build_entry(repo, meta, args):
+    latest = meta.get("latest") or {}
     return {
         "id": args.id or slugify(meta["name"]),
         "name": meta["name"],
         "description": meta["description"],
         "icon": meta["icon"],
-        "version": "Latest",
-        "latestVersion": "Latest",
-        "downloadUrl": "#",
+        "version": latest.get("ver", "Latest"),
+        "latestVersion": latest.get("ver", "Latest"),
+        "downloadUrl": latest.get("url", "#"),
         "repoUrl": f"https://github.com/{repo}",
         "githubRepo": repo,
         "gitlabRepo": "", "codebergRepo": "", "gitlabDomain": "",
@@ -126,7 +137,7 @@ def build_entry(repo, meta, args):
         "packageName": meta["packageName"],
         "category": args.category,
         "platform": "Android",
-        "size": "Varies",
+        "size": latest.get("size", "Varies"),
         "author": args.author or repo.split("/")[0],
         "screenshots": meta["screenshots"],
     }
