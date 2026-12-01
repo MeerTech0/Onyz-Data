@@ -54,5 +54,26 @@
   "screenshots": [
    "https://raw.githubusercontent.com/MeerTech0/Clipmo/HEAD/fastlane/metadata/android/en-US/images/screenshots/og-image.png"
   ]
+ },
+ {
+  "id": "onyz-agent",
+  "name": "Onyz Agent",
+  "description": "Smart AI agent — tasks, habits and work automation, powered by AI.",
+  "icon": "https://raw.githubusercontent.com/MeerTech0/Onyz-Agent/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+  "version": "1.0.0",
+  "latestVersion": "1.0.0",
+  "downloadUrl": "https://github.com/MeerTech0/Onyz-Agent/releases/download/v1.0.0/OnyzAgent.apk",
+  "repoUrl": "https://github.com/MeerTech0/Onyz-Agent",
+  "githubRepo": "MeerTech0/Onyz-Agent",
+  "gitlabRepo": "",
+  "codebergRepo": "",
+  "gitlabDomain": "",
+  "releaseKeyword": "OnyzAgent",
+  "packageName": "com.onyz.agent",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "9 MB",
+  "author": "Sameer",
+  "screenshots": []
  }
 ]
