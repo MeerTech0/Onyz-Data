@@ -1,0 +1,7 @@
+{
+  "appsJsonUrl": "https://raw.githubusercontent.com/RookieEnough/Orion-Data/refs/heads/main/apps.json",
+  "maintenanceMode": false,
+  "latestStoreVersion": "3.0.3",
+  "minStoreVersion": "3.0.0",
+  "storeDownloadUrl": "https://github.com/MeerTech0/Onyz-Store/releases/latest/download/OnyzStore.apk"
+}
